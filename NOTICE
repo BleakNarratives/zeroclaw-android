@@ -1,0 +1,15 @@
+zeroclaw-android
+Copyright (c) 2026 BleakNarratives
+
+This repository contains original build notes, scripts, and wrapper code by
+BleakNarratives, licensed under the MIT License (see LICENSE).
+
+It also contains an unmodified prebuilt binary of zeroclaw
+(the files `bin/zeroclaw` and `zeroclaw`), built from upstream source:
+https://github.com/zeroclaw-labs/zeroclaw
+
+Upstream zeroclaw is Copyright (c) the zeroclaw-labs contributors and is
+licensed under the Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+
+The MIT License in this repository does not apply to that upstream binary.

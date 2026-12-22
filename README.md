@@ -118,7 +118,10 @@ In the interest of saving you the same pain:
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+- Build notes, scripts, and wrapper code: MIT — see [LICENSE](LICENSE)
+- Prebuilt `zeroclaw` binary: built from [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw), licensed under Apache-2.0 — see [NOTICE](NOTICE)
+
+The repo root also carries a duplicate copy of the binary (`zeroclaw`) beside `bin/zeroclaw`; they are byte-identical. Use `bin/zeroclaw`.
 
 ---
 
@@ -130,12 +133,6 @@ See [LORE.md](LORE.md). There's something hidden in there. Find it.
 
 *Built by [@BleakNarratives](https://github.com/BleakNarratives) with an assist from Claude.*  
 *If this helped you, star the repo. If it didn't work, open an issue.*
-
-## Support
-https://ko-fi.com/bleaknarratives
-
-## Support
-https://ko-fi.com/bleaknarratives
 
 ## Support
 https://ko-fi.com/bleaknarratives
