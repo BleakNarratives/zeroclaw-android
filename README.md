@@ -119,7 +119,7 @@ In the interest of saving you the same pain:
 ## License
 
 - Build notes, scripts, and wrapper code: MIT — see [LICENSE](LICENSE)
-- Prebuilt `zeroclaw` binary: built from [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw), licensed under Apache-2.0 — see [NOTICE](NOTICE)
+- Prebuilt `zeroclaw` binary: built from [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw), licensed under Apache-2.0 — see [NOTICE](NOTICE) and [LICENSE-Apache-2.0](LICENSE-Apache-2.0)
 
 The repo root also carries a duplicate copy of the binary (`zeroclaw`) beside `bin/zeroclaw`; they are byte-identical. Use `bin/zeroclaw`.
 
